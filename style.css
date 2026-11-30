@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #1e162b;
+  background-image: radial-gradient(circle at top right, #331738, #1e162b 55%, #182938 100%);
+  min-height: 100vh;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, sans-serif;
+  padding: 2rem 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.site-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.logo {
+  max-width: 600px;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  border: 2px solid #df639d;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.site-header h1 {
+  color: #7beeff;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 1.5px;
+}
+
+.games-section h2 {
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.game-card {
+  background-color: #261c36;
+  border: 2px solid #df639d;
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 600px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.game-thumbnail {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.game-info {
+  padding: 1rem 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.game-info h3 {
+  color: #ffffff;
+}
+
+.play-btn {
+  display: inline-block;
+  background-color: #1b77b5;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.65rem 1.25rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.play-btn:hover {
+  background-color: #df639d;
+}
